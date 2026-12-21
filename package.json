@@ -9,7 +9,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dmmulroy/pi-claude-cli"
+    "url": "https://github.com/gwynnnplaine/pi-claude-cli"
   },
   "files": [
     "index.ts",
